@@ -1,0 +1,13 @@
+# Notebook cache and local metadata
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Generated pipeline outputs
+handle-vectors/faiss_output/
+*.faiss
+metadata-handle/pipeline.log
+
+# OS clutter
+.DS_Store
+Thumbs.db
